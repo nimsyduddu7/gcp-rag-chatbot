@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+google-cloud-aiplatform
+google-cloud-storage
+faiss-cpu
+python-dotenv
+pydantic
+PyPDF2
+requests
+numpy
